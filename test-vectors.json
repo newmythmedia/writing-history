@@ -1,0 +1,171 @@
+{
+  "device_id": "5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10",
+  "records": [
+    {
+      "ts": "2026-03-14T09:12:00Z",
+      "type": "device_registered",
+      "payload": {
+        "name": "Elena’s iPad — Safari"
+      },
+      "line": "{\"seq\":1,\"ts\":\"2026-03-14T09:12:00Z\",\"device_id\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"prev_hash\":\"\",\"type\":\"device_registered\",\"version\":1,\"payload\":{\"name\":\"Elena’s iPad — Safari\"},\"hash\":\"2d109cdf5390f2a611db209ab23473703f055518bd27062b0905a55f308f86e3\"}"
+    },
+    {
+      "ts": "2026-03-14T09:12:01Z",
+      "type": "provenance_enabled",
+      "payload": {
+        "baseline_words": 62000,
+        "baseline_files": 47,
+        "day": "2026-03-14"
+      },
+      "line": "{\"seq\":2,\"ts\":\"2026-03-14T09:12:01Z\",\"device_id\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"prev_hash\":\"2d109cdf5390f2a611db209ab23473703f055518bd27062b0905a55f308f86e3\",\"type\":\"provenance_enabled\",\"version\":1,\"payload\":{\"baseline_words\":62000,\"baseline_files\":47,\"day\":\"2026-03-14\"},\"hash\":\"f34fc755680ad305d4e203748fe0468794b306e0cb19d1e75562e66f76347e98\"}"
+    },
+    {
+      "ts": "2026-03-14T09:40:00Z",
+      "type": "run",
+      "payload": {
+        "path": "Manuscrit/chapître-01 — brouillon.md",
+        "origin": "composed",
+        "start_ts": "2026-03-14T09:20:00Z",
+        "end_ts": "2026-03-14T09:40:00Z",
+        "chars": 1840,
+        "words": 312,
+        "day": "2026-03-14"
+      },
+      "line": "{\"seq\":3,\"ts\":\"2026-03-14T09:40:00Z\",\"device_id\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"prev_hash\":\"f34fc755680ad305d4e203748fe0468794b306e0cb19d1e75562e66f76347e98\",\"type\":\"run\",\"version\":1,\"payload\":{\"path\":\"Manuscrit/chapître-01 — brouillon.md\",\"origin\":\"composed\",\"start_ts\":\"2026-03-14T09:20:00Z\",\"end_ts\":\"2026-03-14T09:40:00Z\",\"chars\":1840,\"words\":312,\"day\":\"2026-03-14\"},\"hash\":\"c4a8ece599e8694543cc7fb804b171d408cc645c618da33a0e2ccc27d5660b15\"}"
+    },
+    {
+      "ts": "2026-03-14T09:41:00Z",
+      "type": "rename",
+      "payload": {
+        "from": "Manuscrit/chapître-01 — brouillon.md",
+        "to": "Manuscrit/第一章.md",
+        "kind": "file",
+        "method": "garret"
+      },
+      "line": "{\"seq\":4,\"ts\":\"2026-03-14T09:41:00Z\",\"device_id\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"prev_hash\":\"c4a8ece599e8694543cc7fb804b171d408cc645c618da33a0e2ccc27d5660b15\",\"type\":\"rename\",\"version\":1,\"payload\":{\"from\":\"Manuscrit/chapître-01 — brouillon.md\",\"to\":\"Manuscrit/第一章.md\",\"kind\":\"file\",\"method\":\"garret\"},\"hash\":\"df7a74c7a7b95ff30f7a121c67c28002593f474ada0e7f1c739829343ea9d764\"}"
+    },
+    {
+      "ts": "2026-03-15T07:02:00Z",
+      "type": "annotation",
+      "payload": {
+        "target_device": "5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10",
+        "target_seq": 3,
+        "text": "Drafted in Notes on the train.\n\t\"Quoted\", a back\\slash, a bell \u0007, a line separator   and 🌊."
+      },
+      "line": "{\"seq\":5,\"ts\":\"2026-03-15T07:02:00Z\",\"device_id\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"prev_hash\":\"df7a74c7a7b95ff30f7a121c67c28002593f474ada0e7f1c739829343ea9d764\",\"type\":\"annotation\",\"version\":1,\"payload\":{\"target_device\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"target_seq\":3,\"text\":\"Drafted in Notes on the train.\\n\\t\\\"Quoted\\\", a back\\\\slash, a bell \\u0007, a line separator   and 🌊.\"},\"hash\":\"1c4a7964347572d151ef153beb9a3159e8057e68bc4b55ffc819420099b1761d\"}"
+    },
+    {
+      "ts": "2026-03-15T07:03:00Z",
+      "type": "ai_run",
+      "payload": {
+        "group": "write",
+        "surface": "automation",
+        "provider": "anthropic",
+        "model": null,
+        "path": null,
+        "messages": null,
+        "day": "2026-03-15"
+      },
+      "line": "{\"seq\":6,\"ts\":\"2026-03-15T07:03:00Z\",\"device_id\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"prev_hash\":\"1c4a7964347572d151ef153beb9a3159e8057e68bc4b55ffc819420099b1761d\",\"type\":\"ai_run\",\"version\":1,\"payload\":{\"group\":\"write\",\"surface\":\"automation\",\"provider\":\"anthropic\",\"model\":null,\"path\":null,\"messages\":null,\"day\":\"2026-03-15\"},\"hash\":\"1d8ddec6bbd2b7700d84caa9773b24e9426f73a17a35f710f11bbfec6c050408\"}"
+    },
+    {
+      "ts": "2026-03-15T07:10:00Z",
+      "type": "run",
+      "payload": {
+        "path": "Manuscrit/第一章.md",
+        "origin": "synced",
+        "start_ts": "2026-03-15T07:10:00Z",
+        "end_ts": "2026-03-15T07:10:00Z",
+        "chars": 420,
+        "words": 71,
+        "removed_words": 3,
+        "day": "2026-03-15",
+        "from": "Studio iMac"
+      },
+      "line": "{\"seq\":7,\"ts\":\"2026-03-15T07:10:00Z\",\"device_id\":\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\",\"prev_hash\":\"1d8ddec6bbd2b7700d84caa9773b24e9426f73a17a35f710f11bbfec6c050408\",\"type\":\"run\",\"version\":1,\"payload\":{\"path\":\"Manuscrit/第一章.md\",\"origin\":\"synced\",\"start_ts\":\"2026-03-15T07:10:00Z\",\"end_ts\":\"2026-03-15T07:10:00Z\",\"chars\":420,\"words\":71,\"removed_words\":3,\"day\":\"2026-03-15\",\"from\":\"Studio iMac\"},\"hash\":\"bd67f33dafbc5b4989cb884eeb67cae59da46b7afe4849b8a9a499d70d870aa7\"}"
+    }
+  ],
+  "canonical": [
+    {
+      "name": "nested objects sort at every depth; arrays keep their order",
+      "value": {
+        "b": 1,
+        "a": {
+          "d": [
+            3,
+            {
+              "z": true,
+              "y": null
+            }
+          ],
+          "c": "x"
+        }
+      },
+      "canonical": "{\"a\":{\"c\":\"x\",\"d\":[3,{\"y\":null,\"z\":true}]},\"b\":1}"
+    },
+    {
+      "name": "keys sort by code point, never by UTF-16 unit",
+      "value": {
+        "🌊": "astral U+1F30A",
+        "～": "U+FF5E",
+        "é": 1,
+        "Z": 2,
+        "a": 3
+      },
+      "canonical": "{\"Z\":2,\"a\":3,\"é\":1,\"～\":\"U+FF5E\",\"🌊\":\"astral U+1F30A\"}"
+    },
+    {
+      "name": "only quote, backslash and controls are escaped",
+      "value": {
+        "s": "\"\\/\b\f\n\r\t\u0000\u001f\u007f  é 中 🌊"
+      },
+      "canonical": "{\"s\":\"\\\"\\\\/\\b\\f\\n\\r\\t\\u0000\\u001f\u007f  é 中 🌊\"}"
+    },
+    {
+      "name": "integers",
+      "value": {
+        "n": [
+          0,
+          -1,
+          9007199254740991
+        ]
+      },
+      "canonical": "{\"n\":[0,-1,9007199254740991]}"
+    },
+    {
+      "name": "empty containers",
+      "value": {
+        "o": {},
+        "a": [],
+        "s": ""
+      },
+      "canonical": "{\"a\":[],\"o\":{},\"s\":\"\"}"
+    }
+  ],
+  "heads": [
+    {
+      "name": "the published pin",
+      "heads": {
+        "dev-b": "bbbb",
+        "dev-a": "aaaa"
+      },
+      "manifest": "{\"dev-a\":\"aaaa\",\"dev-b\":\"bbbb\"}",
+      "head_hash": "82733e5563628fb4c32cee9fe68e1601af5230676ccbc92db79cc179c391c4fb"
+    },
+    {
+      "name": "this chain beside a desktop",
+      "heads": {
+        "5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10": "bd67f33dafbc5b4989cb884eeb67cae59da46b7afe4849b8a9a499d70d870aa7",
+        "dev-a": "aaaa"
+      },
+      "manifest": "{\"5b0d6c1e-8f0a-4c7e-9a51-2f3d7e9b4c10\":\"bd67f33dafbc5b4989cb884eeb67cae59da46b7afe4849b8a9a499d70d870aa7\",\"dev-a\":\"aaaa\"}",
+      "head_hash": "fefee36fdef45d2f7750df329e16adb37b5744eb71f97a96410ac921425b1146"
+    },
+    {
+      "name": "no devices",
+      "heads": {},
+      "manifest": "{}",
+      "head_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    }
+  ]
+}
