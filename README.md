@@ -76,9 +76,11 @@ The last lines read either **"The chain is internally consistent"** or **"The ch
 
 You don't have to rely on Garret's program. The [format document](writing-history-format.md) describes the history in full: plain text, one line per entry, SHA-256 and gzip. You can write your own checker in an afternoon. [`verify-writing-history.py`](verify-writing-history.py) is the reference checker. It uses only Python's standard library and makes no network connections, so you can read every line of it first.
 
+[`test-vectors.json`](test-vectors.json) holds exact inputs and outputs to test your own checker against: a short sample history with every line as Garret wrote it, canonical-form cases, and head hashes. If your checker reproduces all of them, it hashes records exactly as Garret does. The format document's "Test vectors" section explains the file.
+
 This repository is a read-only copy. The files are maintained with Garret and updated here automatically, so it doesn't take issues or pull requests.
 
 ## Licence
 
-- The format document, `writing-history-format.md`, is licensed under [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0.txt).
+- The format document, `writing-history-format.md`, and its test vectors, `test-vectors.json`, are licensed under [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0.txt).
 - The checking program, `verify-writing-history.py`, is licensed under the [MIT License](LICENSE).
